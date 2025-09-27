@@ -1,0 +1,11 @@
+.NavList {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 200px;
+
+    &:hover {
+        background-color: aqua;
+    }
+}
